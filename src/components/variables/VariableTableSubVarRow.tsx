@@ -33,20 +33,20 @@ const Type = styled.td`
 interface Props {
   logUuid: (uuid: string) => void;
   name: string;
-  parrentUuid: string;
+  parentUuid: string;
   selected: boolean;
   uuid: string;
 }
 
 const VariableTableSubVarRow: React.FC<Props> = (props: Props) => {
-  const { logUuid, name, parrentUuid, selected, uuid } = props;
+  const { logUuid, name, parentUuid, selected, uuid } = props;
   const variable = useSelector((state: Store) => state.variables[uuid], shallowEqual);
   const { type } = variable;
   const dispatch = useDispatch();
 
   const handleOnKeyDown = (e: React.KeyboardEvent<HTMLTableRowElement>) => {
     if (e.key !== 'Delete') return;
-    dispatch({ type: DELETE_VARIABLE, payload: { uuid: parrentUuid } });
+    dispatch({ type: DELETE_VARIABLE, payload: { uuid: parentUuid } });
   };
 
   return (

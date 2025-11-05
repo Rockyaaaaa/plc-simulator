@@ -9,20 +9,20 @@ import { nanoid } from 'nanoid';
 
 interface Props {
   uuid: string;
-  parrentSelected: boolean;
+  parentSelected: boolean;
 }
 
 export default function Branch(props: Props) {
-  const { uuid, parrentSelected } = props;
+  const { uuid, parentSelected } = props;
   const branches = useSelector((state: Store) => state.branches);
   const simulation = useSelector((state: Store) => state.temp.simulation);
   const selectedUuid = useSelector((state: Store) => state.temp.selectedUuid);
   const branch = branches[uuid];
   const branchRungs = branch.rungs;
   const { input, out } = branch;
-  const fillTopLeft = simulation ? (input ? OUT_ON : ELEMENT) : parrentSelected ? SELECTED : ELEMENT;
+  const fillTopLeft = simulation ? (input ? OUT_ON : ELEMENT) : parentSelected ? SELECTED : ELEMENT;
 
-  const fillMarginRight = simulation ? (out ? OUT_ON : ELEMENT) : parrentSelected ? SELECTED : ELEMENT;
+  const fillMarginRight = simulation ? (out ? OUT_ON : ELEMENT) : parentSelected ? SELECTED : ELEMENT;
 
   return (
     <Box display="flex" flexShrink="0">
@@ -44,7 +44,7 @@ export default function Branch(props: Props) {
         }}
       >
         {branchRungs.map((rungId, index) => {
-          const selected = selectedUuid === rungId || parrentSelected;
+          const selected = selectedUuid === rungId || parentSelected;
           let position: 'middle' | 'top' | 'bottom' = 'middle';
           let fillLeft = simulation ? (input ? OUT_ON : ELEMENT) : selected ? SELECTED : ELEMENT;
           let fillRight = simulation ? (out ? OUT_ON : ELEMENT) : selected ? SELECTED : ELEMENT;
@@ -57,7 +57,7 @@ export default function Branch(props: Props) {
             fillLeft = simulation ? (input ? OUT_ON : ELEMENT) : selected ? SELECTED : ELEMENT;
             fillRight = simulation ? (out ? OUT_ON : ELEMENT) : selected ? SELECTED : ELEMENT;
           }
-          return <BranchRung key={nanoid()} uuid={rungId} parrentSelected={parrentSelected} position={position} fillLeft={fillLeft} fillRight={fillRight} />;
+          return <BranchRung key={nanoid()} uuid={rungId} parentSelected={parentSelected} position={position} fillLeft={fillLeft} fillRight={fillRight} />;
         })}
       </Box>
       <Box

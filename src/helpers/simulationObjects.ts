@@ -1,6 +1,6 @@
 import { Branch, Rungs } from "../interface";
 
-export const findParrentRung = (selectedUuid: string, rungs: Rungs) =>
+export const findParentRung = (selectedUuid: string, rungs: Rungs) =>
   Object.keys(rungs).find((rungUuid) => selectedUuid === rungUuid)
     ? selectedUuid
     : Object.keys(rungs).find((rungUuid) => rungs[rungUuid].elements.find((element) => element === selectedUuid));

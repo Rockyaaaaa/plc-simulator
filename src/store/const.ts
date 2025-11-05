@@ -378,7 +378,7 @@ export const SAMPLE_DRAFT: Store = {
   variables: {
     "43bc8db5-3b7e-4a16-9a0a-72aa74ba8585": {
       name: "Cycle",
-      parrent: "",
+      parent: "",
       type: "Timer",
       usedBy: ["ce73e600-f89b-49e2-b555-5749a0f135ce"],
       subVars: {
@@ -392,7 +392,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "258eff09-669b-411e-9ec6-2aac779a42ea": {
       name: "Cycle.PT",
-      parrent: "43bc8db5-3b7e-4a16-9a0a-72aa74ba8585",
+      parent: "43bc8db5-3b7e-4a16-9a0a-72aa74ba8585",
       type: "Time",
       usedBy: [],
       value: 16000,
@@ -400,7 +400,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "aee891a0-7972-4f4e-959e-975c421f3427": {
       name: "Cycle.ET",
-      parrent: "43bc8db5-3b7e-4a16-9a0a-72aa74ba8585",
+      parent: "43bc8db5-3b7e-4a16-9a0a-72aa74ba8585",
       type: "Time",
       usedBy: ["9d8cb364-2377-447d-b248-a123f15f2b3d", "e09f5e37-a8ea-48cb-b804-8693a5c68c9a"],
       value: 0,
@@ -408,7 +408,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "a3c29fd3-6105-487e-a651-5f1903d58eb7": {
       name: "Cycle.IN",
-      parrent: "43bc8db5-3b7e-4a16-9a0a-72aa74ba8585",
+      parent: "43bc8db5-3b7e-4a16-9a0a-72aa74ba8585",
       type: "Bool",
       usedBy: [],
       value: false,
@@ -416,7 +416,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "a81b3570-e694-479d-9c25-9fd618f9feaa": {
       name: "Cycle.R",
-      parrent: "43bc8db5-3b7e-4a16-9a0a-72aa74ba8585",
+      parent: "43bc8db5-3b7e-4a16-9a0a-72aa74ba8585",
       type: "Bool",
       usedBy: [],
       value: false,
@@ -424,7 +424,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "acd5e52e-d5bf-43c5-a58f-0917ebdca340": {
       name: "Cycle.Q",
-      parrent: "43bc8db5-3b7e-4a16-9a0a-72aa74ba8585",
+      parent: "43bc8db5-3b7e-4a16-9a0a-72aa74ba8585",
       type: "Bool",
       usedBy: ["03aff48a-a435-4bfe-b0a2-dd22746e6cf0"],
       value: false,
@@ -432,7 +432,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "825b6ace-e837-475a-a8bf-8ffa3daa6356": {
       name: "Z0",
-      parrent: "",
+      parent: "",
       type: "Bool",
       value: false,
       usedBy: ["6333825f-08bb-4b37-aa79-3dd6711ac579"],
@@ -440,7 +440,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "eb75dffb-edb1-4a72-9629-a8676f1ff6eb": {
       name: "Z1",
-      parrent: "",
+      parent: "",
       type: "Bool",
       value: false,
       usedBy: ["9a169b83-f7b4-476c-9347-d5c25fb9b4e1"],
@@ -448,7 +448,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "cd4fbe49-e625-47c5-8b5b-1e6b45918320": {
       name: "Z2",
-      parrent: "",
+      parent: "",
       type: "Bool",
       value: false,
       usedBy: ["23747422-9af3-4c4b-a594-6c3b06fd46b3"],
@@ -456,7 +456,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "0e372f26-f7fb-461d-9273-da25dd2529a6": {
       name: "X0",
-      parrent: "",
+      parent: "",
       type: "Bool",
       value: false,
       usedBy: ["05806215-fc0f-47fe-8c91-4056ac3c37e1", "17534c11-db91-4aab-b8f7-de39fe0c7404"],
@@ -464,7 +464,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "ee36c674-6397-4e5c-95b2-da79ebbb937e": {
       name: "TimeOnZ0",
-      parrent: "",
+      parent: "",
       type: "Time",
       value: 3000,
       usedBy: ["9d8cb364-2377-447d-b248-a123f15f2b3d"],
@@ -472,7 +472,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "9507fc08-2ed5-4cd9-b11a-549c8eda0b81": {
       name: "TimeOnZ1",
-      parrent: "",
+      parent: "",
       type: "Time",
       value: 5000,
       usedBy: ["e09f5e37-a8ea-48cb-b804-8693a5c68c9a"],
@@ -480,7 +480,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "7064a440-751b-484c-ad7e-3219ee53f5d1": {
       name: "TimeOnZ2",
-      parrent: "",
+      parent: "",
       type: "Time",
       value: 7000,
       usedBy: ["3d68657d-4cb4-4cac-9d1a-f7eaf38c0269"],
@@ -488,7 +488,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "1bbe2d5e-2b55-426e-9c4e-90f72f510098": {
       name: "SystemOn",
-      parrent: "",
+      parent: "",
       type: "Bool",
       value: false,
       usedBy: [
@@ -501,7 +501,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "bf60348b-99e6-4ae2-b422-adaea18ba3a1": {
       name: "2ClkTmr",
-      parrent: "",
+      parent: "",
       type: "Timer",
       usedBy: ["fb1afdc8-61a3-44f2-a59f-20f4804de05f"],
       subVars: {
@@ -515,7 +515,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "fa682996-e845-4558-b8f4-9742ce0fc764": {
       name: "2ClkTmr.PT",
-      parrent: "bf60348b-99e6-4ae2-b422-adaea18ba3a1",
+      parent: "bf60348b-99e6-4ae2-b422-adaea18ba3a1",
       type: "Time",
       usedBy: [],
       value: 5000,
@@ -523,7 +523,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "df49748e-c7e5-4381-aa27-0c08d8c9f4ae": {
       name: "2ClkTmr.ET",
-      parrent: "bf60348b-99e6-4ae2-b422-adaea18ba3a1",
+      parent: "bf60348b-99e6-4ae2-b422-adaea18ba3a1",
       type: "Time",
       usedBy: [],
       value: 0,
@@ -531,7 +531,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "0430b9af-0bd3-492c-83ac-5eb9a7cc9d95": {
       name: "2ClkTmr.IN",
-      parrent: "bf60348b-99e6-4ae2-b422-adaea18ba3a1",
+      parent: "bf60348b-99e6-4ae2-b422-adaea18ba3a1",
       type: "Bool",
       usedBy: [],
       value: false,
@@ -539,7 +539,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "10ce61d2-840c-4a48-b9ac-4c8ea1d1c21c": {
       name: "2ClkTmr.R",
-      parrent: "bf60348b-99e6-4ae2-b422-adaea18ba3a1",
+      parent: "bf60348b-99e6-4ae2-b422-adaea18ba3a1",
       type: "Bool",
       usedBy: [],
       value: false,
@@ -547,7 +547,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "266281a9-9774-4c43-a63a-a6d8a49a903f": {
       name: "2ClkTmr.Q",
-      parrent: "bf60348b-99e6-4ae2-b422-adaea18ba3a1",
+      parent: "bf60348b-99e6-4ae2-b422-adaea18ba3a1",
       type: "Bool",
       usedBy: [],
       value: false,
@@ -555,7 +555,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "4bb64120-258c-4592-b5af-82fd633a1b34": {
       name: "Counter",
-      parrent: "",
+      parent: "",
       type: "Counter",
       usedBy: ["efdf5071-4dff-4767-b927-7fcebb152e35"],
       subVars: {
@@ -572,7 +572,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "c1e1894e-3143-4050-9fb1-9f0beb9c618b": {
       name: "Counter.PV",
-      parrent: "4bb64120-258c-4592-b5af-82fd633a1b34",
+      parent: "4bb64120-258c-4592-b5af-82fd633a1b34",
       type: "Number",
       usedBy: [],
       value: 2,
@@ -580,7 +580,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "dc3399ee-533f-48d7-90f7-2dc90bb0f96d": {
       name: "Counter.CV",
-      parrent: "4bb64120-258c-4592-b5af-82fd633a1b34",
+      parent: "4bb64120-258c-4592-b5af-82fd633a1b34",
       type: "Number",
       usedBy: ["817fea58-6773-4e9f-95cc-d62e367617cd"],
       value: 0,
@@ -588,7 +588,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "691698c5-3bfe-423a-aa24-d0a41a4d6bc6": {
       name: "Counter.CU",
-      parrent: "4bb64120-258c-4592-b5af-82fd633a1b34",
+      parent: "4bb64120-258c-4592-b5af-82fd633a1b34",
       type: "Bool",
       usedBy: [],
       value: false,
@@ -596,7 +596,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "0171543d-1702-4923-9173-9bcdfc1e3773": {
       name: "Counter.CD",
-      parrent: "4bb64120-258c-4592-b5af-82fd633a1b34",
+      parent: "4bb64120-258c-4592-b5af-82fd633a1b34",
       type: "Bool",
       usedBy: [],
       value: false,
@@ -604,7 +604,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "74955e32-251e-43ae-83d8-d59514471241": {
       name: "Counter.R",
-      parrent: "4bb64120-258c-4592-b5af-82fd633a1b34",
+      parent: "4bb64120-258c-4592-b5af-82fd633a1b34",
       type: "Bool",
       usedBy: ["909f6837-6cf8-4ae6-a0fb-dc8dc6de8b55"],
       value: true,
@@ -612,7 +612,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "9b206219-ba26-4ff3-b26d-21943f2c6b05": {
       name: "Counter.LD",
-      parrent: "4bb64120-258c-4592-b5af-82fd633a1b34",
+      parent: "4bb64120-258c-4592-b5af-82fd633a1b34",
       type: "Bool",
       usedBy: [],
       value: false,
@@ -620,7 +620,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "3d51499d-ed83-4e78-9bc5-ee6756bf002b": {
       name: "Counter.QU",
-      parrent: "4bb64120-258c-4592-b5af-82fd633a1b34",
+      parent: "4bb64120-258c-4592-b5af-82fd633a1b34",
       type: "Bool",
       usedBy: [],
       value: false,
@@ -628,7 +628,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "6bc4df33-894f-4479-8b8f-21a0fedbbea5": {
       name: "Counter.QD",
-      parrent: "4bb64120-258c-4592-b5af-82fd633a1b34",
+      parent: "4bb64120-258c-4592-b5af-82fd633a1b34",
       type: "Bool",
       usedBy: [],
       value: false,
@@ -636,7 +636,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "dedc0fcb-1bda-4bcc-8250-59b1e931d179": {
       name: "2Clicks",
-      parrent: "",
+      parent: "",
       type: "Bool",
       value: false,
       usedBy: ["a0af9d7b-edf0-4b04-a44c-3fce803ce181", "abfc01fd-31ea-41e2-a81c-76d665025532"],
@@ -644,7 +644,7 @@ export const SAMPLE_DRAFT: Store = {
     },
     "61c0117e-d154-45c5-9802-c74fe86713ac": {
       name: "0",
-      parrent: "",
+      parent: "",
       type: "Number",
       value: 0,
       usedBy: ["817fea58-6773-4e9f-95cc-d62e367617cd"],

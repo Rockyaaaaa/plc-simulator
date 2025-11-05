@@ -14,17 +14,17 @@ import BlockHelp from './BlockHelp';
 interface Props {
   isOnlyElementOf1stRung: boolean;
   isOver: boolean;
-  parrentSelected: boolean;
+  parentSelected: boolean;
   toolboxType?: string;
   uuid: string;
 }
 
-export default function LadderBlock({ isOnlyElementOf1stRung, isOver, parrentSelected, toolboxType, uuid }: Props) {
+export default function LadderBlock({ isOnlyElementOf1stRung, isOver, parentSelected, toolboxType, uuid }: Props) {
   const element = useSelector((state: Store) => state.elements[uuid]);
   const simulation = useSelector((state: Store) => state.temp.simulation);
   const selectedUuid = useSelector((state: Store) => state.temp.selectedUuid);
   const { configured, out, parameters, type } = element ?? { type: toolboxType };
-  const selected = selectedUuid === uuid || parrentSelected;
+  const selected = selectedUuid === uuid || parentSelected;
   const isCoil = type === ELEMENTS.OTE || type === ELEMENTS.OTL || type === ELEMENTS.OTU;
   const displayHelp = selectedUuid === uuid && !configured && !isCoil && isOnlyElementOf1stRung;
   const fill = simulation ? (out ? OUT_ON : ELEMENT) : isOver ? DROP_HIGHLIGHT : selected ? SELECTED : ELEMENT;

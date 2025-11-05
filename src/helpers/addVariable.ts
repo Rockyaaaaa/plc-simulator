@@ -13,7 +13,7 @@ export const addVariable = (name: string, type: string) => {
     let newVariables: { [key: string]: Variable } = {};
     newVariables[uuid] = {
       name,
-      parrent: '',
+      parent: '',
       type,
       value,
       usedBy: [],
@@ -27,7 +27,7 @@ export const addVariable = (name: string, type: string) => {
         ...newVariables,
         [subUuid]: {
           name: `${name}.${subName}`,
-          parrent: uuid,
+          parent: uuid,
           type: subType,
           usedBy: [],
           value: subValue,
