@@ -77,7 +77,7 @@ const VariableTableVarRow: React.FC<Props> = (props: Props) => {
             key={`${variableName}SubVar${index}`}
             logUuid={(uuid) => logUuid(uuid)}
             name={subVarName}
-            parrentUuid={uuid}
+            parentUuid={uuid}
             selected={selectedUUID === subVars[subVarName]}
             uuid={subVars[subVarName]}
           />

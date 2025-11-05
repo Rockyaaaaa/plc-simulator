@@ -92,7 +92,7 @@ export const CustomDragLayer = () => {
                 flexShrink: 0,
               }}
             >
-              <Wire color={ELEMENT} flexIndex={0} parrentId={''} />
+              <Wire color={ELEMENT} flexIndex={0} parentId={''} />
             </Box>
             <Box
               sx={{

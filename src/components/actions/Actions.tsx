@@ -12,7 +12,7 @@ import {
   MOVE_OBJECT_RIGHT,
   MOVE_OBJECT_UP,
 } from '../../store/types';
-import { findParrentRung } from '../../helpers/simulationObjects';
+import { findParentRung } from '../../helpers/simulationObjects';
 import ActionButton from './ActionButton';
 import EditElementButton from './EditElementButton';
 import SimulateButton from './SimulateButton';

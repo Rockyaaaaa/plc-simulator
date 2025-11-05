@@ -75,7 +75,7 @@ const VariableTable: React.FC<Props> = ({ mobileUI }: Props) => {
     (state: Store) =>
       Object.keys(state.variables)
         .map((id) => id)
-        .filter((id) => !state.variables[id].parrent),
+        .filter((id) => !state.variables[id].parent),
     shallowEqual,
   );
   const [selectedUUID, setSelectedUUID] = useState('');

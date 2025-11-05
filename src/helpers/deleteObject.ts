@@ -23,22 +23,22 @@ const deleteBranch = (branchUuid: string, draft: Store): Store => {
 
 const deleteBranchRung = (rungId: string, draft: Store): Store => {
   const { branches, rungs } = draft;
-  const parrentBranchId = Object.keys(branches).find((branch) => branches[branch].rungs.includes(rungId));
-  if (parrentBranchId) {
-    branches[parrentBranchId].rungs = branches[parrentBranchId].rungs.filter((rung) => rung !== rungId);
-    const parrentRungId = Object.keys(rungs).find((rung) => rungs[rung].elements.includes(parrentBranchId));
+  const parentBranchId = Object.keys(branches).find((branch) => branches[branch].rungs.includes(rungId));
+  if (parentBranchId) {
+    branches[parentBranchId].rungs = branches[parentBranchId].rungs.filter((rung) => rung !== rungId);
+    const parentRungId = Object.keys(rungs).find((rung) => rungs[rung].elements.includes(parentBranchId));
     deleteRung(rungId, draft);
-    if (parrentRungId) {
-      draft.temp.selectedUuid = parrentRungId;
-      if (branches[parrentBranchId].rungs.length === 1) {
-        const remainingRungId = branches[parrentBranchId].rungs[0];
+    if (parentRungId) {
+      draft.temp.selectedUuid = parentRungId;
+      if (branches[parentBranchId].rungs.length === 1) {
+        const remainingRungId = branches[parentBranchId].rungs[0];
         const remainingElements = rungs[remainingRungId].elements;
-        const parentBranchIndex = rungs[parrentRungId].elements.findIndex((element) => element === parrentBranchId);
-        draft.rungs[parrentRungId].elements = rungs[parrentRungId].elements.filter((element) => element !== parrentBranchId);
-        draft.rungs[parrentRungId].elements.splice(parentBranchIndex, 0, ...remainingElements);
-        delete draft.branches[parrentBranchId];
+        const parentBranchIndex = rungs[parentRungId].elements.findIndex((element) => element === parentBranchId);
+        draft.rungs[parentRungId].elements = rungs[parentRungId].elements.filter((element) => element !== parentBranchId);
+        draft.rungs[parentRungId].elements.splice(parentBranchIndex, 0, ...remainingElements);
+        delete draft.branches[parentBranchId];
         delete draft.rungs[remainingRungId];
-        draft.temp.selectedUuid = parrentRungId;
+        draft.temp.selectedUuid = parentRungId;
       }
     }
   }

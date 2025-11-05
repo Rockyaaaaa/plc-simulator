@@ -11,22 +11,22 @@ import { getEmptyImage } from 'react-dnd-html5-backend';
 interface Props {
   blockIndex: number;
   isOnlyElementOf1stRung: boolean;
-  parrentId: string;
-  parrentSelected: boolean;
+  parentId: string;
+  parentSelected: boolean;
   uuid: string;
 }
 
 export default function DraggableBlock(props: Props) {
-  const { blockIndex, isOnlyElementOf1stRung, parrentId, parrentSelected, uuid } = props;
+  const { blockIndex, isOnlyElementOf1stRung, parentId, parentSelected, uuid } = props;
   const dispatch = useDispatch();
   const simulation = useSelector((state: Store) => state.temp.simulation);
   const selectedUuid = useSelector((state: Store) => state.temp.selectedUuid);
-  const selected = selectedUuid === uuid || parrentSelected;
+  const selected = selectedUuid === uuid || parentSelected;
 
   const [{ isDragging }, drag, preview] = useDrag(
     () => ({
       type: BLOCK,
-      item: { dragBlockIndex: blockIndex, dragRungId: parrentId, uuid },
+      item: { dragBlockIndex: blockIndex, dragRungId: parentId, uuid },
       end: (item, monitor) => {
         const dropResult: ElementDropResult | null = monitor.getDropResult();
         if (item && dropResult) {
@@ -56,7 +56,7 @@ export default function DraggableBlock(props: Props) {
         type: BLOCK,
         dropId: uuid,
         dropIndex: blockIndex,
-        dropRungId: parrentId,
+        dropRungId: parentId,
       }),
       collect: (monitor) => ({
         isOver: !!monitor.isOver(),
@@ -65,7 +65,7 @@ export default function DraggableBlock(props: Props) {
         return !isDragging;
       },
     }),
-    [parrentId, blockIndex, isDragging],
+    [parentId, blockIndex, isDragging],
   );
 
   const combinedRef = (node: HTMLElement) => {
@@ -110,7 +110,7 @@ export default function DraggableBlock(props: Props) {
       <LadderBlock
         isOnlyElementOf1stRung={isOnlyElementOf1stRung}
         isOver={isOver && !isDragging}
-        parrentSelected={selected}
+        parentSelected={selected}
         uuid={uuid}
       />
     </Box>

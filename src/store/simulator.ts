@@ -4,7 +4,7 @@ import { INITIAL_DRAFT, SAMPLE_DRAFT } from "./const";
 import { Diagram, Store } from "../interface";
 import { addRung } from "../helpers/addRung";
 import { assignParameter } from "../helpers/assignParameter";
-import { findParrentRung } from "../helpers/simulationObjects";
+import { findParentRung } from "../helpers/simulationObjects";
 import { cycleScan } from "../helpers/cycleScan";
 import { deleteObject, reduceBranch } from "../helpers/deleteObject";
 import { deleteVariable } from "../helpers/deleteVariable";
@@ -63,8 +63,8 @@ export default function (state = INITIAL_DRAFT, action: { type: string; payload:
         case TYPES.ADD_ELEMENT: {
           const { block, blockId, dropRungId, dropIndex } = action.payload;
           const selectedUuid = draft.temp.selectedUuid;
-          const parrentRungUuid = selectedUuid ? findParrentRung(selectedUuid, draft.rungs) : draft.runglist[0];
-          const rungId = dropRungId ? dropRungId : parrentRungUuid;
+          const parentRungUuid = selectedUuid ? findParentRung(selectedUuid, draft.rungs) : draft.runglist[0];
+          const rungId = dropRungId ? dropRungId : parentRungUuid;
           if (rungId) {
             const elements = draft.rungs[rungId]?.elements;
             const selectedIndex = elements.findIndex((element) => element === selectedUuid) + 1;
