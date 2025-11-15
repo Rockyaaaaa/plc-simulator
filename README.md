@@ -27,6 +27,10 @@ yarn install
 yarn start
 ```
 
+## Documentation
+
+- [Project Tutorial](docs/project-tutorial.md) – 深入了解项目架构、数据模型、运行机制与扩展指南。
+
 ## Contributing
 
 We welcome contributions from the community! Please follow these steps to contribute:
